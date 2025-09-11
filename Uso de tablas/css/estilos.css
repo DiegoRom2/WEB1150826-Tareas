@@ -1,0 +1,30 @@
+body{
+    background-color: rgb(250, 154, 154);
+}
+
+    h1 {
+        color: rgb(58, 3, 3);
+        font-size: 2em;
+        text-align: center;
+    }
+    p{
+        color: rgb(58, 3, 3);
+    } 
+
+
+/* id declaracion -> # */
+
+#parrafo2{
+    text-align: justify;
+    background-color: rgb(241, 151, 99);
+    font-size: 20px;
+}
+
+table th {
+    background-color: rgb(245, 202, 202);
+    font-size: 25px;
+}
+table td {
+    font-size: 20px;
+    text-align: center;
+}
