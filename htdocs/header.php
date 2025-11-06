@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro</title>
+   <!--<link rel="stylesheet" href="./media/css/estilos.css">-->!
+     <!--Import Google Icon Font-->
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link href="css/materialize.css" type="text/css" rel="stylesheet" media="screen,projection"/>
+    <link href="css/style.css" type="text/css" rel="stylesheet" media="screen,projection"/> 
+</head>
+
+<body>
+
+    <nav class="light-blue lighten-1" role="navigation">
+        <div class="nav-wrapper container">
+        <a id="logo-container" href="./index.php" class="brand-logo">Hosting</a>
+        <ul class="right hide-on-med-and-down">
+            <li><a href="./index.php">Inicio</a></li>
+            <li><a href="./registro.php">Registro</a></li>
+            <li><a href="./listar.php">Lista de usuarios</a></li>
+        </ul>
+
+        <ul id="nav-mobile" class="sidenav">
+            <li><a href="./index.php">Inicio</a></li>
+            <li><a href="./registro.php">Registro</a></li>
+            <li><a href="./listar.php">Lista de usuarios</a></li>
+        </ul>
+        <a href="#" data-target="nav-mobile" class="sidenav-trigger"><i class="material-icons">menu</i></a>
+        </div>
+    </nav>
+
+    <main class="container section">
+<body>
